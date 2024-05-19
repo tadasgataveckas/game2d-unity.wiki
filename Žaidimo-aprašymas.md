@@ -1,0 +1,1 @@
+Pagrindinis veikėjas medkirtys, nusprendžia ieškoti turtų. Jiems įgyti, veikėjas turi nugalėti visus priešus ir surinkti visus lobius iš skrynių.
